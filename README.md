@@ -1,4 +1,5 @@
 # VR Gameboy Emulator
+**// Currently only a rough concept, development still ongoing for exporting to standalone headsets like Quest or Pico**
 **A fully functional Original Game Boy (DMG) emulator built in Unity (C#), playable inside a virtual reality environment.**
 
 > 🎮 [Watch the Demo](https://drive.google.com/file/d/14_9mVZJsXZd3joc0SvVOPSWBpv8WyC4e)
